@@ -6,4 +6,10 @@
     <string name="btnComenzar">Comenzar</string>
     <string name="imagen_de_bienvenida_a_taskmaster">Imagen de bienvenida a TaskMaster</string>
     <img name="imgWelcome">ImagenWelcome</img>
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_contrasena">Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="titulo_login">Iniciar Sesión</string>
+
+
 </resources>
